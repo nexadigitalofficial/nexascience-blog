@@ -27,7 +27,7 @@ logger = logging.getLogger("nexascience-bulletin")
 def load_json(path: Path, default: Any) -> Any:
     if not path.exists():
         return default
-    with path.open("r", encoding="utf-8") as f:
+    with path.open("r", encoding="utf-8-sig") as f:
         return json.load(f)
 
 
@@ -83,6 +83,7 @@ def main() -> int:
         return 0
 
     preferred_langs = list(cfg.get("preferred_transcript_langs") or ["en", "tr"])
+    min_relevance = int(cfg.get("min_relevance_score", 6))
     summarized_items: list[dict[str, Any]] = []
 
     for cand in candidates:
@@ -108,6 +109,12 @@ def main() -> int:
             logger.error("Gemini summarization failed for %s: %s", cand.video_id, exc)
             continue
 
+        score = int(ai_data.get("relevance_score", 0))
+        seen_ids.add(cand.video_id)
+        if score < min_relevance:
+            logger.info("Filtered out [%s] %s (relevance %d < %d)", cand.video_id, cand.title, score, min_relevance)
+            continue
+
         summarized_items.append({
             "video_id": cand.video_id,
             "url": cand.url,
@@ -119,14 +126,13 @@ def main() -> int:
             "thumbnail": cand.thumbnail,
             "source_query": cand.source_query,
             "transcript_language": lang_code,
-            "relevance_score": ai_data.get("relevance_score", 7),
+            "relevance_score": score,
             "category": ai_data.get("category", "Other"),
             "topics": ai_data.get("topics", []),
             "entities": ai_data.get("entities", []),
             "tr": ai_data["tr"],
             "en": ai_data["en"],
         })
-        seen_ids.add(cand.video_id)
 
     if args.dry_run or not summarized_items:
         return 0
