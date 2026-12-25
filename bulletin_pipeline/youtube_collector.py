@@ -154,9 +154,9 @@ def discover_videos(
             continue
         consider(seed_meta, allow_old=True)
 
-        related_terms = [seed_meta.title]
+        related_terms = [f"{seed_meta.title} longevity aging science"]
         if seed_meta.tags:
-            related_terms.append(" ".join(seed_meta.tags[:3]) + " longevity")
+            related_terms.append(" ".join(seed_meta.tags[:3]) + " longevity research")
 
         for term in related_terms:
             if len(discovered) >= max_total:
