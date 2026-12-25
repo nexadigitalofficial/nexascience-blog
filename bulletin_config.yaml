@@ -13,8 +13,9 @@ keywords:
   - "epigenetic clock biological age"
 
 max_videos_per_keyword: 5
-max_related_per_seed: 5
-max_total_videos_per_run: 8
+max_related_per_seed: 3
+max_total_videos_per_run: 6
+min_relevance_score: 6
 max_video_age_days: 30
 min_duration_seconds: 180
 max_duration_seconds: 7200
