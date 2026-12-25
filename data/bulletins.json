@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bulletin-sample-seed",
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T10:39:00+00:00",
+    "video_count": 1,
+    "digest": {
+      "tr": {
+        "title": "Örnek Sayı: Yapay Zeka ve Longevity Yarışı",
+        "overview": "Bu örnek bülten, seed video (4iCcjhwMJVY) ile NexaScience /bulten sayfasının hemen test edilmesi için oluşturulmuştur. GitHub Actions veya scripts/run_bulletin.py çalıştırıldığında Gemini API tarafından gerçek günlük bültenle güncellenecektir.",
+        "highlights": [
+          "Yapay zeka ve biyoteknoloji yatırımları yaşlanma karşıtı araştırmaları hızlandırıyor.",
+          "SRSF1 gibi genetik hedefler ve hücresel yeniden programlama modelleri öne çıkıyor.",
+          "Longevity escape velocity kavramı teknoloji girişimcilerinin gündeminde."
+        ]
+      },
+      "en": {
+        "title": "Sample Issue: The AI & Longevity Race",
+        "overview": "This sample bulletin is seeded with your reference video (4iCcjhwMJVY) so the /bulten page renders immediately. Running GitHub Actions or scripts/run_bulletin.py will populate live Gemini-generated summaries.",
+        "highlights": [
+          "AI and tech-backed biotech ventures are accelerating aging research.",
+          "Genetic targets like SRSF1 and cellular age-reversal models are gaining momentum.",
+          "Longevity escape velocity is becoming a central theme for longevity labs."
+        ]
+      }
+    },
+    "items": [
+      {
+        "video_id": "4iCcjhwMJVY",
+        "url": "https://www.youtube.com/watch?v=4iCcjhwMJVY",
+        "title": "Please Don't Die Before 2032",
+        "channel": "Seed Reference Video",
+        "duration_seconds": null,
+        "upload_date": "2026-12-25",
+        "view_count": null,
+        "thumbnail": "https://i.ytimg.com/vi/4iCcjhwMJVY/hqdefault.jpg",
+        "source_query": "seed_video",
+        "transcript_language": "en",
+        "relevance_score": 10,
+        "category": "AI & Biotech",
+        "topics": ["Longevity", "AI Drug Discovery", "Cellular Reprogramming", "Aging"],
+        "entities": ["SRSF1", "Altos Labs", "Retro Biosciences"],
+        "tr": {
+          "headline": "2032'den Önce Ölme: Yapay Zeka ile Yaşlanmayı Tersine Çevirmek",
+          "summary": "Yapay zeka modellerinin ve biyoteknoloji girişimlerinin biyolojik yaşlanmayı yavaşlatma veya tersine çevirme yarışını nasıl hızlandırdığını ele alıyor. Genetik hedefler ve hücresel yaş gençleştirme yaklaşımları üzerinde duruyor.",
+          "key_takeaways": [
+            "Teknoloji liderlerinin desteklediği longevity şirketleri hücresel yeniden programlamaya odaklanıyor.",
+            "Yapay zeka, yaşlanma ile ilişkili genetik hedeflerin (ör. SRSF1) keşfini hızlandırıyor.",
+            "Longevity escape velocity hedefi bilimsel yol haritasının merkezinde yer alıyor."
+          ],
+          "why_it_matters": "Yapay zekanın biyolojiye uygulanması, yaşlanma karşıtı tedavilerin keşif süresini dramatik biçimde kısaltma potansiyeli taşıyor."
+        },
+        "en": {
+          "headline": "Please Don't Die Before 2032: AI & Longevity Breakthroughs",
+          "summary": "Explores how artificial intelligence and tech-backed biotech ventures are accelerating the race to slow down or reverse biological aging. Highlights emerging genetic targets and cellular age-reversal models.",
+          "key_takeaways": [
+            "Major tech-backed ventures are investing heavily in cellular reprogramming.",
+            "AI models are accelerating discovery of aging-related genetic targets such as SRSF1.",
+            "Longevity escape velocity is framed as a key milestone for the next decade."
+          ],
+          "why_it_matters": "Applying AI to aging biology has the potential to compress decades of therapeutic discovery into years."
+        }
+      }
+    ]
+  }
+]
