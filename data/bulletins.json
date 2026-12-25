@@ -1,26 +1,26 @@
 [
   {
-    "id": "bulletin-sample-seed",
+    "id": "bulletin-20261225-174325",
     "date": "2026-12-25",
-    "generated_at": "2026-12-25T10:39:00+00:00",
-    "video_count": 1,
+    "generated_at": "2026-12-25T17:43:25.766396+00:00",
+    "video_count": 6,
     "digest": {
       "tr": {
-        "title": "Örnek Sayı: Yapay Zeka ve Longevity Yarışı",
-        "overview": "Bu örnek bülten, seed video (4iCcjhwMJVY) ile NexaScience /bulten sayfasının hemen test edilmesi için oluşturulmuştur. GitHub Actions veya scripts/run_bulletin.py çalıştırıldığında Gemini API tarafından gerçek günlük bültenle güncellenecektir.",
+        "title": "NexaScience Uzun Ömür Bülteni: Yapay Zeka ile Yaşlanmayı Tersine Çevirmek",
+        "overview": "Yapay zeka ve biyoteknolojideki üstel gelişmeler, yaşlanma karşıtı araştırmaları benzeri görülmemiş bir hıza kavuşturarak hücre reprogramlaması ve erken teşhis alanlarında devrim yaratıyor. 2030'a doğru yaklaşırken, bu çığır açan yenilikler insan ömrünü uzatma ve uzun ömür kaçış hızına ulaşma potansiyeli taşıyor.",
         "highlights": [
-          "Yapay zeka ve biyoteknoloji yatırımları yaşlanma karşıtı araştırmaları hızlandırıyor.",
-          "SRSF1 gibi genetik hedefler ve hücresel yeniden programlama modelleri öne çıkıyor.",
-          "Longevity escape velocity kavramı teknoloji girişimcilerinin gündeminde."
+          "Yapay zeka modelleri ve AlphaFold ile ilaç keşfi ve protein katlanması hızlanıyor.",
+          "Yamanaka faktörleri ve kısmi epigenetik reprogramlama ile insanlarda yaşlanmayı tersine çevirme denemeleri başlıyor.",
+          "Teknoloji liderlerinin milyarlarca dolarlık yatırımlarıyla uzun ömür kaçış hızına yaklaşılıyor."
         ]
       },
       "en": {
-        "title": "Sample Issue: The AI & Longevity Race",
-        "overview": "This sample bulletin is seeded with your reference video (4iCcjhwMJVY) so the /bulten page renders immediately. Running GitHub Actions or scripts/run_bulletin.py will populate live Gemini-generated summaries.",
+        "title": "NexaScience Longevity Bulletin: Reversing Aging with Artificial Intelligence",
+        "overview": "Exponential advancements in artificial intelligence and biotechnology are supercharging anti-aging research, revolutionizing cellular reprogramming and early disease diagnostics. As we approach 2030, these breakthroughs are rapidly transforming biological age reversal from science fiction into an attainable reality.",
         "highlights": [
-          "AI and tech-backed biotech ventures are accelerating aging research.",
-          "Genetic targets like SRSF1 and cellular age-reversal models are gaining momentum.",
-          "Longevity escape velocity is becoming a central theme for longevity labs."
+          "AI models like AlphaFold are drastically accelerating drug discovery and protein folding.",
+          "Human clinical trials utilizing Yamanaka factors and partial epigenetic reprogramming are underway.",
+          "Multi-billion-dollar investments from tech leaders are bringing humanity closer to longevity escape velocity."
         ]
       }
     },
@@ -29,36 +29,309 @@
         "video_id": "4iCcjhwMJVY",
         "url": "https://www.youtube.com/watch?v=4iCcjhwMJVY",
         "title": "Please Don't Die Before 2032",
-        "channel": "Seed Reference Video",
-        "duration_seconds": null,
-        "upload_date": "2026-12-25",
-        "view_count": null,
-        "thumbnail": "https://i.ytimg.com/vi/4iCcjhwMJVY/hqdefault.jpg",
+        "channel": "There's An AI For That",
+        "duration_seconds": 830,
+        "upload_date": "2026-12-24",
+        "view_count": 59186,
+        "thumbnail": "https://i.ytimg.com/vi/4iCcjhwMJVY/maxresdefault.jpg",
         "source_query": "seed_video",
         "transcript_language": "en",
         "relevance_score": 10,
         "category": "AI & Biotech",
-        "topics": ["Longevity", "AI Drug Discovery", "Cellular Reprogramming", "Aging"],
-        "entities": ["SRSF1", "Altos Labs", "Retro Biosciences"],
+        "topics": [
+          "AI-driven aging research",
+          "Cellular reprogramming",
+          "Longevity escape velocity",
+          "Biomarkers and aging clocks",
+          "Gene discovery"
+        ],
+        "entities": [
+          "SRSF1",
+          "Shinya Yamanaka",
+          "Jeff Bezos",
+          "Sam Altman",
+          "David Sinclair",
+          "Ray Kurzweil"
+        ],
         "tr": {
-          "headline": "2032'den Önce Ölme: Yapay Zeka ile Yaşlanmayı Tersine Çevirmek",
-          "summary": "Yapay zeka modellerinin ve biyoteknoloji girişimlerinin biyolojik yaşlanmayı yavaşlatma veya tersine çevirme yarışını nasıl hızlandırdığını ele alıyor. Genetik hedefler ve hücresel yaş gençleştirme yaklaşımları üzerinde duruyor.",
+          "headline": "Yapay Zeka ve Genetik Yeniliklerle Yaşlanma Karşıtı Araştırmalarda Devrim",
+          "summary": "Yapay zeka modelleri, binlerce geni ve milyonlarca hücre verisini analiz ederek yaşlanmayı yavaşlatan SRSF1 gibi kritik genleri ve yaşlanma karşıtı aday ilaçları hızla keşfetmektedir. Bu gelişmeler, Ray Kurzweil gibi vizyonerlerin 2032 yılı öngörüsüyle desteklenen 'longevity escape velocity' (uzun ömür kaçış hızı) hedefine ulaşmada kritik bir dönüm noktası oluşturmaktadır.",
           "key_takeaways": [
-            "Teknoloji liderlerinin desteklediği longevity şirketleri hücresel yeniden programlamaya odaklanıyor.",
-            "Yapay zeka, yaşlanma ile ilişkili genetik hedeflerin (ör. SRSF1) keşfini hızlandırıyor.",
-            "Longevity escape velocity hedefi bilimsel yol haritasının merkezinde yer alıyor."
+            "Yapay zeka, 20.000'den fazla insan genini tarayarak hücresel yaşlanmayı en çok yavaşlatan SRSF1 genini tespit etmiştir.",
+            "Gladstone Enstitüsü ve NVIDIA ortaklığıyla geliştirilen yapay zeka modelleri, tek hücre düzeyinde yaşlanma dinamiklerini simüle edebilmektedir.",
+            "Jeff Bezos, Sam Altman ve Brian Armstrong gibi teknoloji liderleri milyarlarca dolarlık fonlarla yaşlanma karşıtı biyoteknoloji girişimlerini desteklemektedir.",
+            "FDA'nın yaşlanmayı tıbbi bir durum olarak ele almaya yönelik yeni bilimsel planları, yaşlanma karşıtı klinik araştırmaların önünü açma potansiyeli taşımaktadır."
           ],
-          "why_it_matters": "Yapay zekanın biyolojiye uygulanması, yaşlanma karşıtı tedavilerin keşif süresini dramatik biçimde kısaltma potansiyeli taşıyor."
+          "why_it_matters": "Yapay zekanın veri analiz sürecini yıllardan dakikalara indirmesi, yaşlanma tedavisini teorik bir olasılıktan gerçeğe dönüştürerek insan ömrünü sağlıklı bir şekilde uzatma yarışını benzeri görülmemiş bir hıza taşımaktadır."
         },
         "en": {
-          "headline": "Please Don't Die Before 2032: AI & Longevity Breakthroughs",
-          "summary": "Explores how artificial intelligence and tech-backed biotech ventures are accelerating the race to slow down or reverse biological aging. Highlights emerging genetic targets and cellular age-reversal models.",
+          "headline": "AI-Driven Gene Discovery and Cellular Reprogramming Accelerate Longevity Research",
+          "summary": "Artificial intelligence is revolutionizing geroscience by rapidly screening thousands of genes and millions of cells to identify key longevity targets like SRSF1 and repurpose anti-aging drugs. Backed by multi-billion-dollar investments from tech leaders, these AI-powered breakthroughs are bringing humanity closer to achieving 'longevity escape velocity' within the next decade.",
           "key_takeaways": [
-            "Major tech-backed ventures are investing heavily in cellular reprogramming.",
-            "AI models are accelerating discovery of aging-related genetic targets such as SRSF1.",
-            "Longevity escape velocity is framed as a key milestone for the next decade."
+            "AI analyzed over 20,000 human genes to identify SRSF1, a master gene switch that significantly reduces cellular age and extends healthy lifespan in mice.",
+            "The Gladstone Institutes and NVIDIA developed advanced AI models capable of mapping and predicting single-cell aging dynamics in real time.",
+            "Tech billionaires including Jeff Bezos, Sam Altman, and Brian Armstrong are heavily funding biotech startups currently advancing anti-aging therapies into human clinical trials.",
+            "Shifting regulatory perspectives from agencies like the FDA toward recognizing aging-related conditions signal a major step forward for translational longevity medicine."
           ],
-          "why_it_matters": "Applying AI to aging biology has the potential to compress decades of therapeutic discovery into years."
+          "why_it_matters": "By drastically compressing the timeline of biological discovery and therapeutic validation, AI bridges the gap between theoretical anti-aging research and clinical application, transforming the future of human healthspan."
+        }
+      },
+      {
+        "video_id": "qE2jcxCUzzU",
+        "url": "https://www.youtube.com/watch?v=qE2jcxCUzzU",
+        "title": "AI Can Make Longevity Real | Death Optional by 2030!",
+        "channel": "PRO ROBOTS",
+        "duration_seconds": 985,
+        "upload_date": "2025-11-22",
+        "view_count": 21798,
+        "thumbnail": "https://i.ytimg.com/vi/qE2jcxCUzzU/maxresdefault.jpg",
+        "source_query": "related:4iCcjhwMJVY",
+        "transcript_language": "en",
+        "relevance_score": 10,
+        "category": "AI & Biotech",
+        "topics": [
+          "AI-driven drug discovery",
+          "Longevity escape velocity",
+          "Cellular reprogramming",
+          "Robotic surgery",
+          "Biological aging reversal"
+        ],
+        "entities": [
+          "Sam Altman",
+          "Jeff Bezos",
+          "Retro Biosciences",
+          "Altos Labs",
+          "OpenAI",
+          "David Sinclair"
+        ],
+        "tr": {
+          "headline": "Yapay Zeka ve Biyoteknoloji ile 2030'da Yaşlanmayı Tersine Çevirmek",
+          "summary": "Video, yapay zekanın tıp ve yaşlanma karşıtı araştırmalardaki devrimci rolünü ele alarak 2030 yılına kadar ölümün 'isteğe bağlı' hale gelebileceğini inceliyor. Hücresel yeniden programlama, robotik cerrahi ve yapay zeka destekli ilaç keşiflerindeki son gelişmeler, biyolojik saatin geri sarılabileceğini gösteriyor.",
+          "key_takeaways": [
+            "Yapay zeka, ilaç geliştirme süreçlerini ve maliyetlerini önemli ölçüde azaltmaktadır.",
+            "Retro Biosciences ve Altos Labs gibi şirketler hücreleri gençlik durumuna döndürmek için milyonlarca dolar yatırıma sahiptir.",
+            "Da Vinci ve Neuralink gibi robotik sistemler cerrahide milimetrik hassasiyet sağlamaktadır.",
+            "2030 yılına kadar teknolojinin insan ömrünü yaşlanma hızından daha hızlı uzatacağı öngörülmektedir."
+          ],
+          "why_it_matters": "Bu gelişmeler, yapay zekanın yaşlanmayı tedavi edilebilir bir hastalık olarak ele alarak insan ömrünü radikal bir şekilde uzatma potansiyelini doğrulamaktadır."
+        },
+        "en": {
+          "headline": "Making Death Optional by 2030 Through Artificial Intelligence and Biotech",
+          "summary": "This video explores the revolutionary role of artificial intelligence in medicine and aging research, suggesting that death could become optional by 2030. Recent breakthroughs in cellular reprogramming, robotic surgery, and AI-driven drug discovery demonstrate that reversing the biological clock is rapidly transitioning from science fiction to reality.",
+          "key_takeaways": [
+            "AI significantly slashes the time and cost required for early-stage drug discovery and molecule design.",
+            "Major tech leaders are heavily backing ventures like Retro Biosciences and Altos Labs to achieve cellular reprogramming.",
+            "Advanced robotic surgical systems provide superhuman precision and drastically improve patient recovery outcomes.",
+            "The concept of 'longevity escape velocity' suggests science may soon add more than one year of life per year survived."
+          ],
+          "why_it_matters": "It highlights how converging AI and biotechnology could fundamentally redefine human lifespan by treating aging itself as a curable condition."
+        }
+      },
+      {
+        "video_id": "dQYKcjvXhIY",
+        "url": "https://www.youtube.com/watch?v=dQYKcjvXhIY",
+        "title": "Please Don't Die In The Next 5 Years",
+        "channel": "There's An AI For That",
+        "duration_seconds": 1206,
+        "upload_date": "2026-08-24",
+        "view_count": 1380679,
+        "thumbnail": "https://i.ytimg.com/vi/dQYKcjvXhIY/maxresdefault.jpg",
+        "source_query": "related:4iCcjhwMJVY",
+        "transcript_language": "en",
+        "relevance_score": 10,
+        "category": "AI & Biotech",
+        "topics": [
+          "AI-driven drug discovery",
+          "cellular reprogramming",
+          "protein folding",
+          "longevity research",
+          "gene editing"
+        ],
+        "entities": [
+          "David Sinclair",
+          "DeepMind",
+          "AlphaFold",
+          "OpenAI",
+          "Altos Labs",
+          "Retro Biosciences"
+        ],
+        "tr": {
+          "headline": "Yapay Zeka ve Biyoteknoloji Yaşlanma Araştırmalarında Nasıl Devrim Yaratıyor?",
+          "summary": "Yapay zeka modelleri ve AlphaFold gibi çığır açan araçlar, protein katlanmasını, gen düzenlemeyi ve hücresel yeniden programlamayı hızlandırarak yaşlanma karşıtı araştırmaları dönüştürmektedir. Hayvan modellerindeki başarılı gençleştirme deneyleri insan klinik çalışmalarına taşınırken, AI tabanlı erken teşhis yöntemleri kritik hastalıkların önüne geçmektedir.",
+          "key_takeaways": [
+            "AlphaFold gibi yapay zeka modelleri protein yapısı tahmin sürecini yıllardan dakikalara indirmiştir.",
+            "Hücresel yeniden programlama genleri aracılığıyla hücrelerin genç durumuna döndürülebildiği klinik aşamalara geçilmiştir.",
+            "Yapay zeka destekli ilaç keşifleri ve erken teşhis taramaları, hastaların ölümcül hastalıklara yakalanma riskini azaltmaktadır.",
+            "Milyarderler tarafından finanse edilen Altos Labs ve Retro Biosciences gibi şirketler insan ömrünü uzatmak için milyarlarca dolar yatırım yapmaktadır.",
+            "İnsan yaşam süresinin doğal bir üst sınıra (yaklaşık 115-120 yaş) sahip olup olmadığı bilim dünyasında hâlâ tartışılmaktadır."
+          ],
+          "why_it_matters": "Biyolojinin keşfedilen bir olgudan tasarlanan bir mühendislik alanına dönüşmesi, yaşlanmanın temel mekanizmalarını kökten değiştirebilecek ilk klinik araçları sunmaktadır."
+        },
+        "en": {
+          "headline": "How Artificial Intelligence and Biotechnology are Revolutionizing Longevity Research",
+          "summary": "Artificial intelligence models and breakthrough tools like AlphaFold are transforming anti-aging research by accelerating protein folding, gene editing, and cellular reprogramming. As successful rejuvenation experiments in animal models transition into human clinical trials, AI-driven early diagnostics are beginning to intercept fatal diseases before they manifest.",
+          "key_takeaways": [
+            "AI models like AlphaFold have reduced protein structure prediction from years to mere minutes.",
+            "Cellular reprogramming via specific genes has advanced to human clinical trials to restore youthfulness to damaged tissues.",
+            "AI-driven drug discovery and early screening tools are significantly cutting down development times and improving survival rates.",
+            "Well-funded entities like Altos Labs and Retro Biosciences are injecting billions into reversing human cellular aging.",
+            "The debate over whether human lifespan has a hard biological ceiling near 120 years remains a central open scientific question."
+          ],
+          "why_it_matters": "The shift of biology from an observational science to an engineered discipline provides the first actionable tools to target the underlying processes of aging."
+        }
+      },
+      {
+        "video_id": "hhJw_X6pVDc",
+        "url": "https://www.youtube.com/watch?v=hhJw_X6pVDc",
+        "title": "We Just Reversed Aging In Humans",
+        "channel": "There's An AI For That",
+        "duration_seconds": 1440,
+        "upload_date": "2026-11-03",
+        "view_count": 435165,
+        "thumbnail": "https://i.ytimg.com/vi/hhJw_X6pVDc/maxresdefault.jpg",
+        "source_query": "related:4iCcjhwMJVY",
+        "transcript_language": "en",
+        "relevance_score": 10,
+        "category": "AI & Biotech",
+        "topics": [
+          "AI-driven drug discovery",
+          "cellular reprogramming",
+          "gene editing",
+          "xenotransplantation",
+          "aging biomarkers"
+        ],
+        "entities": [
+          "Shinya Yamanaka",
+          "Life Biosciences",
+          "Insilico Medicine",
+          "Retro Biosciences",
+          "Altos Labs",
+          "CRISPR"
+        ],
+        "tr": {
+          "headline": "Yapay Zeka ve Biyoteknoloji ile İnsan Yaşlanmasını Tersine Çevirme Çalışmaları",
+          "summary": "Video, yapay zekanın biyoteknoloji ve genetik alanındaki devrimsel etkilerini ele alarak, hücresel yeniden programlama, yapay zeka tasarımı ilaçlar ve gen düzenleyiciler sayesinde insan yaşlanmasını yavaşlatma ve hastalıkları tedavi etme potansiyelini inceliyor. Glokom tedavisinde Yamanaka faktörlerinin ilk insan denemelerinden, yapay zekanın tarihte ilk kez sıfırdan tasarladığı gen editörlerine kadar longevity alanındaki en son dönüm noktaları aktarılıyor.",
+          "key_takeaways": [
+            "Yapay zeka modelleri, protein yapılarını ve DNA dizilerini analiz ederek ilaç keşif süreçlerini yıllardan haftalara indirmektedir.",
+            "Hayvan organlarının (örneğin domuz böbreği) insanlarda geçici süreyle başarıyla kullanılması, xenotransplantasyon alanında umut vadediyor.",
+            "Yamanaka gen faktörleri insan hücrelerini gençleştirmede umut vadederken, glokom tedavisindeki erken denemeler görme kaybını kısmen iyileştirmiştir.",
+            "Yapay zeka tabanlı biyobelirteçler ve yaşlanma saatleri, ilaçların biyolojik yaş üzerindeki etkilerini hassasiyetle ölçebilmektedir."
+          ],
+          "why_it_matters": "Yapay zeka, on yıllar süren biyolojik veri analizini ve deneme-yanılma süreçlerini hızlandırarak insan ömrünü ve sağkalım süresini uzatmada dönüm noktası niteliğinde tedavi ve araçların geliştirilmesini sağlamaktadır."
+        },
+        "en": {
+          "headline": "Accelerating Human Longevity and Cellular Reversal through Artificial Intelligence",
+          "summary": "This video explores how artificial intelligence is transforming biotech by dramatically accelerating drug discovery, cellular reprogramming, and novel gene editing to target human aging. It highlights groundbreaking milestones, from early human trials using Yamanaka factors to treat glaucoma to AI-designed therapeutics that bypass decades of traditional trial-and-error.",
+          "key_takeaways": [
+            "AI models drastically accelerate drug discovery and protein design, reducing timelines from years to mere weeks.",
+            "Cellular reprogramming utilizing optimized Yamanaka factors demonstrates potential in reversing cellular aging markers in human tissues.",
+            "Xenotransplantation advancements, such as genetically modified pig kidneys, successfully sustain human life temporarily as bridge therapies.",
+            "AI-powered aging clocks and biological data analysis enable precise tracking of human physiological age and drug efficacy."
+          ],
+          "why_it_matters": "AI removes the historical data-processing bottlenecks of biology, shifting longevity research from slow empirical guesswork to high-speed computational design capable of translating aging interventions into clinical realities."
+        }
+      },
+      {
+        "video_id": "qPEJ1khUN2w",
+        "url": "https://www.youtube.com/watch?v=qPEJ1khUN2w",
+        "title": "2026 Age Reversal: 5 Real Innovations To Stop Us Growing Old",
+        "channel": "Longevity Science News",
+        "duration_seconds": 904,
+        "upload_date": "2026-01-31",
+        "view_count": 44895,
+        "thumbnail": "https://i.ytimg.com/vi/qPEJ1khUN2w/maxresdefault.jpg",
+        "source_query": "longevity research 2026",
+        "transcript_language": "en",
+        "relevance_score": 10,
+        "category": "Cellular Reprogramming",
+        "topics": [
+          "cellular age reversal",
+          "epigenetic reprogramming",
+          "cancer vaccines",
+          "tissue regeneration",
+          "gene therapy"
+        ],
+        "entities": [
+          "Life Biosciences",
+          "David Sinclair",
+          "Ankiva",
+          "MIT",
+          "Stanford",
+          "New Limit"
+        ],
+        "tr": {
+          "headline": "2026 Yaş Tersine Çevirme ve Biyoteknoloji Çığır Açan Gelişmeler",
+          "summary": "2026 yılının başlarında yaşlanma karşıtı bilimde FDA onaylı hücresel yaş tersine çevirme denemeleri, kanser aşıları, organ ve doku rejenerasyonu alanlarında tarihi adımlar atıldı. Kısmi epigenetik yeniden programlama ve tek dozlu GLP-1 gen terapileri gibi yenilikler, insan sağlığında devrim yaratmaya hazırlanıyor.",
+          "key_takeaways": [
+            "Life Biosciences, hücre yaşını geri sarma hedefli ilk insan gen terapisi denemesi için FDA onayı aldı.",
+            "MRNA tabanlı kanser aşıları ve Abblelex teknolojisi, bağışıklık sistemini tümörlere karşı harekete geçiriyor.",
+            "Stanford ve Japon bilim insanları sırasıyla kıkırdak ve kayıp dişlerin rejenerasyonu için klinik aşamalara geçti.",
+            "Hücresel düzeyde karaciğer gençleştirme ve tek dozluk GLP-1 gen terapileri geliştiriliyor.",
+            "Multipl Skleroz (MS) tetikleyicisi olan spesifik bağırsak bakterileri ikiz çalışmalarıyla kanıtlandı."
+          ],
+          "why_it_matters": "Bu gelişmeler, hastalıkları yönetmek yerine yaşlanmanın kök nedenlerini hücresel düzeyde tersine çevirme potansiyeli taşıdığı için longevity alanında dönüm noktası niteliğindedir."
+        },
+        "en": {
+          "headline": "2026 Age Reversal & Biotech Innovations Redefine Longevity Science",
+          "summary": "Early 2026 has witnessed unprecedented breakthroughs in longevity science, including FDA-approved human trials for cellular age reversal, advanced cancer vaccines, and tissue regeneration. Innovations such as partial epigenetic reprogramming and one-shot gene therapies are poised to redefine the future of human health.",
+          "key_takeaways": [
+            "Life Biosciences secured FDA approval for the first human trial testing cellular age reversal via Yamanaka factors.",
+            "New mRNA cancer vaccines and sugar-shield-stripping antibodies are demonstrating rapid tumor elimination.",
+            "Researchers are advancing clinical trials for cartilage and tooth regeneration, alongside liver rejuvenation therapies.",
+            "Fractal Health is developing single-injection GLP-1 gene therapies to replace lifelong weekly weight-loss shots.",
+            "Identical twin studies identified specific gut bacteria capable of triggering Multiple Sclerosis."
+          ],
+          "why_it_matters": "These advancements represent a paradigm shift from merely managing age-related diseases to actively reversing aging and regenerating tissues at the molecular level."
+        }
+      },
+      {
+        "video_id": "aEg_8mIqHwo",
+        "url": "https://www.youtube.com/watch?v=aEg_8mIqHwo",
+        "title": "Will AI Cure Aging Before You Die? . . . [Longevity Escape Velocity]",
+        "channel": "Ray Campbell",
+        "duration_seconds": 762,
+        "upload_date": "2023-12-07",
+        "view_count": 23238,
+        "thumbnail": "https://i.ytimg.com/vi/aEg_8mIqHwo/maxresdefault.jpg",
+        "source_query": "related:4iCcjhwMJVY",
+        "transcript_language": "en",
+        "relevance_score": 9,
+        "category": "AI & Biotech",
+        "topics": [
+          "Artificial Intelligence",
+          "Longevity Escape Velocity",
+          "Protein Folding",
+          "Xenobots",
+          "Drug Discovery"
+        ],
+        "entities": [
+          "AlphaFold",
+          "Google DeepMind",
+          "Ray Kurzweil",
+          "Michael Levin",
+          "David Sinclair"
+        ],
+        "tr": {
+          "headline": "Yapay Zeka Destekli Biyoteknoloji Yaşlanma Karşıtı Çözümlerde Dönüm Noktası mı?",
+          "summary": "Video, yapay zekanın protein katlanması, ilaç taraması ve hücre bazlı robotlar (xenobots) gibi alanlardaki üstel gelişimi sayesinde longevity escape velocity (uzun ömür kaçış hızı) eşiğine ne kadar hızlı yaklaştığımızı inceliyor. Ancak bu teknolojilere erişimin demokratikleştirilmesi ve kâr odaklı sağlık sistemlerinden arındırılması, gelecekteki toplumsal eşitsizlikleri önlemek için kritik bir zorunluluk olarak vurgulanıyor.",
+          "key_takeaways": [
+            "AlphaFold ve benzeri yapay zeka araçları, protein katlanması ve ilaç keşfi süreçlerini aylar veya yıllardan günlere indiriyor.",
+            "Xenobots gibi hücresel robot teknolojileri, vücut içinde hedefe yönelik onarımlar yapmak için biyoloji ile teknolojiyi birleştiriyor.",
+            "Yapay zekanın ivmesi, geleneksel tıbbi ilerlemelere kıyasla yaşlanmayı tersine çevirme hedefini çok daha erken bir tarihe taşıyabilir.",
+            "Sağlık hizmetlerinin kâr motivasyonundan arındırılması, uzun ömür teknolojilerinin sadece zengin azınlığın değil tüm insanlığın erişimine sunulması için hayati önem taşımaktadır."
+          ],
+          "why_it_matters": "Yapay zekanın biyoteknolojik araştırmalara entegrasyonu, yaşlanmayı tersine çevirme tedavisini teorik bir olasılıktan yakın gelecekteki somut bir gerçeğe dönüştürmektedir."
+        },
+        "en": {
+          "headline": "Will Artificial Intelligence Accelerate Longevity Escape Velocity and Cure Aging?",
+          "summary": "This video explores how exponential advancements in artificial intelligence—ranging from Google's AlphaFold to xenobots and automated drug screening—are rapidly accelerating our timeline toward longevity escape velocity. It also highlights the critical socioeconomic dilemma of whether these breakthrough therapies will be democratized or monopolized by the wealthy elite.",
+          "key_takeaways": [
+            "AlphaFold drastically cuts down the time required to understand protein structures and identify therapeutic targets from years to days.",
+            "Xenobots created from human cells offer a novel biological-technological hybrid approach for targeted internal healing.",
+            "AI-driven screening processes allow researchers to test thousands of compounds rapidly to pinpoint promising anti-aging candidates.",
+            "Decoupling longevity medicine from profit incentives is essential to prevent extreme societal stratification and ensure global access."
+          ],
+          "why_it_matters": "Integrating artificial intelligence into aging research dramatically compresses the timeline of drug discovery, shifting humanity closer to biological immortality."
         }
       }
     ]
