@@ -1,3 +1,4 @@
+import json
 import os
 from datetime import datetime, timezone
 from functools import wraps
@@ -132,6 +133,42 @@ def download_file(post_id):
         as_attachment=True,
         download_name=post.file_original_name
     )
+
+
+# ==========================================
+# LONGEVITY YOUTUBE BÜLTENİ ROTALARI
+# ==========================================
+
+def _load_bulletins():
+    bulletins_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'bulletins.json')
+    if not os.path.exists(bulletins_path):
+        return []
+    try:
+        with open(bulletins_path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+            return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
+@app.route('/bulten')
+@app.route('/bulletin')
+def bulletin():
+    bulletins = _load_bulletins()
+    return render_template('bulletin.html', bulletins=bulletins)
+
+
+@app.route('/api/bulletins')
+def api_bulletins():
+    return jsonify(_load_bulletins())
+
+
+@app.route('/api/bulletins/latest')
+def api_bulletins_latest():
+    bulletins = _load_bulletins()
+    if not bulletins:
+        return jsonify({'error': 'Henüz bülten oluşturulmadı.'}), 404
+    return jsonify(bulletins[0])
 
 
 # ==========================================

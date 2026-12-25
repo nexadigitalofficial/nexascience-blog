@@ -1,0 +1,254 @@
+{% extends 'base.html' %}
+
+{% block title %}Longevity Bülteni | NexaScience{% endblock %}
+
+{% block content %}
+<div class="space-y-8 animate-fadeIn">
+    <!-- Hero Başlık -->
+    <section class="glass-panel rounded-2xl p-6 sm:p-8 border border-slate-800/80 relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-72 h-72 bg-teal-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+            <div class="space-y-2 max-w-2xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300 text-xs font-semibold tracking-wider uppercase">
+                    <i class="fa-solid fa-dna"></i>
+                    <span id="badge-text">Otomatik Araştırma Bülteni</span>
+                </div>
+                <h1 id="page-title" class="text-3xl sm:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-teal-300 via-cyan-200 to-indigo-200 bg-clip-text text-transparent">
+                    Longevity YouTube Bülteni
+                </h1>
+                <p id="page-subtitle" class="text-slate-400 text-sm sm:text-base">
+                    YouTube'daki güncel longevity, yapay zeka ve biyoteknoloji videolarının transkriptlerinden otomatik özetlenen günlük bilimsel bülten.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+                <div class="inline-flex p-1 rounded-xl bg-slate-950/80 border border-slate-800" role="group" aria-label="Dil Seçimi">
+                    <button id="lang-tr" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all bg-teal-500 text-slate-950">TR</button>
+                    <button id="lang-en" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-400 hover:text-slate-200">EN</button>
+                </div>
+
+                <select id="issue-select" class="bg-slate-950/80 border border-slate-700/80 text-slate-200 text-xs font-medium rounded-xl px-3.5 py-2 focus:outline-none focus:border-teal-500"></select>
+
+                <a href="{{ url_for('api_bulletins_latest') }}" target="_blank" rel="noopener"
+                   class="text-xs font-semibold text-slate-300 hover:text-teal-300 px-3 py-2 rounded-xl border border-slate-800 hover:border-teal-500/40 bg-slate-900/70 transition-colors flex items-center gap-1.5">
+                    <i class="fa-solid fa-code text-[11px]"></i> JSON API
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Editör Özeti Kartı -->
+    <section id="digest-panel" class="glass-panel rounded-2xl p-6 border border-slate-800/80">
+        <div class="flex flex-wrap items-center gap-3 text-xs font-semibold text-teal-400 mb-2">
+            <span id="digest-date"><i class="fa-regular fa-calendar mr-1"></i>—</span>
+            <span class="text-slate-600">&bull;</span>
+            <span id="digest-count">0 video</span>
+        </div>
+        <h2 id="digest-title" class="text-xl sm:text-2xl font-bold text-slate-100 mb-2">Yükleniyor...</h2>
+        <p id="digest-overview" class="text-slate-300 text-sm sm:text-base leading-relaxed"></p>
+        <ul id="digest-highlights" class="mt-4 space-y-1.5 text-sm text-cyan-200/90 list-disc list-inside"></ul>
+    </section>
+
+    <!-- Arama ve Kategori Filtreleri -->
+    <section class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="relative w-full md:max-w-sm">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-xs"></i>
+            <input id="bulletin-search" type="search"
+                   placeholder="Konu, gen, ilaç veya kanal ara..."
+                   class="w-full pl-9 pr-4 py-2.5 bg-slate-950/70 border border-slate-800 rounded-xl text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-teal-500/70 transition-colors" />
+        </div>
+        <div id="category-pills" class="flex flex-wrap gap-2"></div>
+    </section>
+
+    <!-- Video Kartları Grid -->
+    <section id="cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></section>
+
+    <div id="empty-state" class="hidden text-center py-16 glass-panel rounded-2xl border border-slate-800/80">
+        <i class="fa-solid fa-flask text-3xl text-slate-600 mb-3"></i>
+        <p id="empty-text" class="text-slate-400 text-sm">Eşleşen video bulunamadı.</p>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+(() => {
+    const bulletins = {{ bulletins | tojson }};
+    const UI = {
+        tr: {
+            badge: "Otomatik Araştırma Bülteni",
+            title: "Longevity YouTube Bülteni",
+            subtitle: "YouTube'daki güncel longevity, yapay zeka ve biyoteknoloji videolarının transkriptlerinden otomatik özetlenen günlük bilimsel bülten.",
+            search: "Konu, gen, ilaç veya kanal ara...",
+            all: "Tümü",
+            watch: "YouTube'da İzle",
+            why: "Neden önemli?",
+            empty: "Eşleşen video bulunamadı.",
+            noData: "Henüz yayınlanmış bir bülten bulunmuyor.",
+            videos: (n) => `${n} video`
+        },
+        en: {
+            badge: "Automated Research Digest",
+            title: "Longevity YouTube Bulletin",
+            subtitle: "Daily scientific digest automatically summarized from transcripts of the latest longevity, AI, and biotech YouTube videos.",
+            search: "Search topic, gene, drug, or channel...",
+            all: "All",
+            watch: "Watch on YouTube",
+            why: "Why it matters?",
+            empty: "No matching videos found.",
+            noData: "No bulletin issues published yet.",
+            videos: (n) => `${n} videos`
+        }
+    };
+
+    let lang = "tr";
+    let issueIdx = 0;
+    let activeCat = "ALL";
+    let searchTerm = "";
+
+    const el = {
+        badge: document.getElementById("badge-text"),
+        title: document.getElementById("page-title"),
+        subtitle: document.getElementById("page-subtitle"),
+        btnTr: document.getElementById("lang-tr"),
+        btnEn: document.getElementById("lang-en"),
+        issueSelect: document.getElementById("issue-select"),
+        digestDate: document.getElementById("digest-date"),
+        digestCount: document.getElementById("digest-count"),
+        digestTitle: document.getElementById("digest-title"),
+        digestOverview: document.getElementById("digest-overview"),
+        digestHighlights: document.getElementById("digest-highlights"),
+        search: document.getElementById("bulletin-search"),
+        pills: document.getElementById("category-pills"),
+        grid: document.getElementById("cards-grid"),
+        empty: document.getElementById("empty-state"),
+        emptyText: document.getElementById("empty-text"),
+    };
+
+    const esc = (s) => String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+
+    function render() {
+        const t = UI[lang];
+        el.badge.textContent = t.badge;
+        el.title.textContent = t.title;
+        el.subtitle.textContent = t.subtitle;
+        el.search.placeholder = t.search;
+        el.emptyText.textContent = t.empty;
+
+        el.btnTr.className = `px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all ${lang === "tr" ? "bg-teal-500 text-slate-950" : "text-slate-400 hover:text-slate-200"}`;
+        el.btnEn.className = `px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all ${lang === "en" ? "bg-teal-500 text-slate-950" : "text-slate-400 hover:text-slate-200"}`;
+
+        if (!bulletins.length) {
+            el.digestTitle.textContent = t.noData;
+            el.grid.innerHTML = "";
+            el.empty.classList.remove("hidden");
+            return;
+        }
+
+        const issue = bulletins[issueIdx];
+        const digest = (issue.digest && (issue.digest[lang] || issue.digest.en)) || {};
+        el.digestDate.innerHTML = `<i class="fa-regular fa-calendar mr-1"></i>${esc(issue.date)}`;
+        el.digestCount.textContent = t.videos((issue.items || []).length);
+        el.digestTitle.textContent = digest.title || t.title;
+        el.digestOverview.textContent = digest.overview || "";
+        el.digestHighlights.innerHTML = (digest.highlights || [])
+            .map(h => `<li>${esc(h)}</li>`)
+            .join("");
+
+        const categories = ["ALL", ...new Set((issue.items || []).map(it => it.category || "Other"))];
+        el.pills.innerHTML = categories.map(cat => {
+            const active = cat === activeCat;
+            const cls = active
+                ? "bg-teal-500/20 border-teal-400/50 text-teal-300"
+                : "bg-slate-900/70 border-slate-800 text-slate-400 hover:border-slate-700 hover:text-slate-200";
+            return `<button type="button" data-cat="${esc(cat)}" class="cat-pill px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${cls}">${esc(cat === "ALL" ? t.all : cat)}</button>`;
+        }).join("");
+
+        el.pills.querySelectorAll(".cat-pill").forEach(btn => {
+            btn.addEventListener("click", () => {
+                activeCat = btn.dataset.cat;
+                render();
+            });
+        });
+
+        const q = searchTerm.trim().toLowerCase();
+        const filtered = (issue.items || []).filter(it => {
+            if (activeCat !== "ALL" && (it.category || "Other") !== activeCat) return false;
+            if (!q) return true;
+            const loc = it[lang] || it.en || {};
+            const text = [
+                it.title, it.channel, it.category,
+                ...(it.topics || []), ...(it.entities || []),
+                loc.headline, loc.summary
+            ].join(" ").toLowerCase();
+            return text.includes(q);
+        });
+
+        el.empty.classList.toggle("hidden", filtered.length > 0);
+        el.grid.innerHTML = filtered.map(it => {
+            const loc = it[lang] || it.en || {};
+            const takeaways = (loc.key_takeaways || []).map(k => `<li>${esc(k)}</li>`).join("");
+            const tags = [...(it.entities || []), ...(it.topics || [])]
+                .slice(0, 6)
+                .map(tag => `<span class="px-2 py-0.5 rounded-md text-[11px] bg-slate-950/70 border border-slate-800 text-slate-400">${esc(tag)}</span>`)
+                .join("");
+
+            return `
+            <article class="glass-panel rounded-2xl overflow-hidden flex flex-col hover:border-teal-500/40 transition-all group">
+                <div class="relative aspect-video bg-slate-950 overflow-hidden">
+                    <img src="${esc(it.thumbnail)}" alt="${esc(it.title)}" loading="lazy"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                    <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-950/85 border border-teal-500/40 text-teal-300">
+                        ${esc(it.relevance_score ?? "-")}/10
+                    </span>
+                    <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded-lg text-[11px] font-semibold bg-slate-950/85 border border-cyan-500/30 text-cyan-300">
+                        ${esc(it.category || "Other")}
+                    </span>
+                </div>
+                <div class="p-5 flex flex-col flex-1 gap-3">
+                    <div class="flex items-center justify-between text-[11px] text-slate-400">
+                        <span class="truncate pr-2"><i class="fa-brands fa-youtube text-rose-400 mr-1"></i>${esc(it.channel)}</span>
+                        <span class="shrink-0">${esc(it.upload_date || issue.date)}</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-100 leading-snug">${esc(loc.headline || it.title)}</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">${esc(loc.summary || "")}</p>
+                    ${takeaways ? `<ul class="space-y-1 text-xs text-slate-300 list-disc list-inside">${takeaways}</ul>` : ""}
+                    ${loc.why_it_matters ? `
+                        <div class="text-xs bg-cyan-950/40 border-l-2 border-cyan-400 px-3 py-2 rounded-r-lg text-cyan-100/90">
+                            <strong class="text-cyan-300">${esc(t.why)}</strong> ${esc(loc.why_it_matters)}
+                        </div>
+                    ` : ""}
+                    <div class="flex flex-wrap gap-1.5 pt-1">${tags}</div>
+                    <div class="mt-auto pt-3">
+                        <a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-slate-950 bg-gradient-to-r from-teal-400 to-cyan-400 hover:from-teal-300 hover:to-cyan-300 transition-all shadow-lg shadow-teal-500/15">
+                            <i class="fa-solid fa-play text-[10px]"></i> ${esc(t.watch)}
+                        </a>
+                    </div>
+                </div>
+            </article>`;
+        }).join("");
+    }
+
+    el.issueSelect.innerHTML = bulletins.map((b, i) =>
+        `<option value="${i}">${esc(b.date)} (${(b.items || []).length})</option>`
+    ).join("");
+    el.issueSelect.addEventListener("change", () => {
+        issueIdx = Number(el.issueSelect.value);
+        activeCat = "ALL";
+        render();
+    });
+    el.btnTr.addEventListener("click", () => { lang = "tr"; render(); });
+    el.btnEn.addEventListener("click", () => { lang = "en"; render(); });
+    el.search.addEventListener("input", () => { searchTerm = el.search.value; render(); });
+
+    render();
+})();
+</script>
+{% endblock %}

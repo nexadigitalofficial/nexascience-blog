@@ -1,0 +1,33 @@
+# NexaScience Longevity YouTube Bulletin Configuration
+
+seed_videos:
+  - "https://www.youtube.com/watch?v=4iCcjhwMJVY"
+
+keywords:
+  - "longevity research 2026"
+  - "AI longevity breakthrough"
+  - "cellular reprogramming aging reversal"
+  - "longevity escape velocity"
+  - "anti aging clinical trials"
+  - "senolytics lifespan extension"
+  - "epigenetic clock biological age"
+
+max_videos_per_keyword: 5
+max_related_per_seed: 5
+max_total_videos_per_run: 8
+max_video_age_days: 30
+min_duration_seconds: 180
+max_duration_seconds: 7200
+preferred_transcript_langs:
+  - "en"
+  - "tr"
+
+gemini:
+  model: "gemini-2.5-flash"
+  max_transcript_chars: 45000
+
+output:
+  bulletins_json: "data/bulletins.json"
+  latest_json: "data/latest.json"
+  history_file: "data/seen_videos.json"
+  max_bulletins_kept: 60
